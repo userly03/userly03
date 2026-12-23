@@ -12,8 +12,7 @@ I build end-to-end systems combining real-time physical simulation, geospatial d
 | **[Vigía](https://github.com/userly03/Vigia)** | Real-time global submarine cable surveillance fusing live AIS vessel traffic, ~700 cables, and ocean current/wind drift models validated against NOAA buoys. | `Django` `PostGIS` `Celery/Redis` `MapLibre` |
 | **[Atoq](https://github.com/userly03/Atoq)** | Reproducible statistical auditing engine with SHA-256 frozen preregistration, null-model hypothesis testing, and interactive visual exploration. | `Python` `SciPy` `Statsmodels` `React` `D3.js` |
 | **[Majestic](https://github.com/userly03/majestic)** | Lineage-graph root-cause analysis agent with MCP tool server, episodic metadata memory, and CI/CD impact gate simulator (83 unit & integration tests). | `Python` `MCP` `DataHub` `CI/CD` |
-| **[Simulador EW](https://github.com/userly03/rocket-dron<img width="1366" height="647" alt="vigia-demo" src="https://github.com/user-attachments/assets/87525532-fb6e-468e-b059-cfc4f270836d" />
-)** | 60 FPS electromagnetic warfare & HPM counter-UAS physics engine (Friis transmission equation + proportional navigation) streamed over WebSockets to a 3D tactical view. | `Python` `FastAPI` `WebSocket` `Three.js` |
+| **[Simulador EW](https://github.com/userly03/rocket-dron)** | 60 FPS electromagnetic warfare & HPM counter-UAS physics engine (Friis transmission equation + proportional navigation) streamed over WebSockets to a 3D tactical view. | `Python` `FastAPI` `WebSocket` `Three.js` |
 
 ---
 
